@@ -37,7 +37,7 @@ import:    https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/LiaScript_Dr
 Teil 3
 ========
 
-![Holztextur](assets/images/holztextur.jpg)<!-- style="width:450px" -->
+![Nahaufnahme einer Holzoberfläche mit sichtbarer Maserung und natürlicher Holzstruktur.](assets/images/holztextur.jpg "Holztextur als natürlicher Hintergrund. Bild von [ricevangelista via Pixabay](https://pixabay.com/de/illustrations/holz-textur-holz-holz-hintergrund-2306231/), Pixabay Content License, veröffentlicht am 12. Mai 2017.")<!-- style="width:450px" -->
 
 _Quelle: Pixabay, Ric Evangelista_
 
@@ -107,7 +107,7 @@ _Quelle aller Holz-Abbildungen:_ _https://holzvomfach.de/fachwissen-holz/holz-ab
 </div>
 
 <div class="flex-child" style="min-width: 150px">
-![Holzparkett](assets/images/lots_of_boards.jpg)<!-- style="width:250px" -->
+![Unregelmäßig übereinanderliegende Holzbretter mit sichtbarer Maserung.](assets/images/lots_of_boards.jpg "Wild übereinanderliegende Holzbretter mit natürlicher Holzstruktur. Bild von [Lantaikayu-biz via Pixabay](https://pixabay.com/de/photos/fu%C3%9Fboden-holz-holzbohlen-parkett-6990002/), Pixabay Content License, veröffentlicht am 5. Februar 2022.")<!-- style="width:250px" -->
 
 <a  href="https://pixabay.com/de/photos/fu%C3%9Fboden-holz-holzbohlen-parkett-6990002/"  target=_blank>_Quelle: Pixabay, Lantaikayu-biz_</a>
 
@@ -228,7 +228,4 @@ _Quelle aller Holz-Abbildungen:_ _https://holzvomfach.de/fachwissen-holz/holz-ab
 
 ## Geschafft ! 👏
 
-![Jubel](assets/images/colorfull_jumping.jpg)<!-- style="width: 500px" -->
-
-
-<a  href="https://pixabay.com/de/illustrations/freude-springen-luftsprung-spa%C3%9F-3940425/" target=_blank>_Quelle: Pixabay, geralt_</a>
+![Bunte Silhouetten mehrerer springender Menschen vor weißem Hintergrund als Symbol für Freude, Spaß und Lebensfreude.](assets/images/colorfull_jumping.jpg "Farbige Silhouetten springender Menschen als Ausdruck von Freude und Spaß. Bild von [geralt via Pixabay](https://pixabay.com/de/illustrations/freude-springen-luftsprung-spa%C3%9F-3940425/), Pixabay Content License, veröffentlicht am 19. Januar 2019.")
